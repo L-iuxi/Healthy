@@ -63,6 +63,7 @@ Healthy
 └── vite.config.ts
 ```
 
+
 ## 快速开始
 
 ### 环境要求
@@ -118,3 +119,6 @@ npm run build-only
 ### 后端部署
 
 后端为标准 Node.js 服务，可部署至 Railway、Render 等平台，需配置 MongoDB 连接地址与 `PORT` 环境变量。
+
+### 项目预览
+[![Demo](https://img.shields.io/badge/Demo-Online-success)](https://mayby-healthy.vercel.app)
